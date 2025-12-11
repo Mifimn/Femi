@@ -2,23 +2,14 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer utilities {
-  .text-shadow {
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-  }
-
-  /* Hide scrollbar for Chrome, Safari and Opera */
-  .no-scrollbar::-webkit-scrollbar {
-      display: none;
-  }
-
-  /* Hide scrollbar for IE, Edge and Firefox */
-  .no-scrollbar {
-      -ms-overflow-style: none;  /* IE and Edge */
-      scrollbar-width: none;  /* Firefox */
-  }
+html, body {
+  background-color: #f0f0f0; /* Off-white Paper Color */
+  color: #111;
+  overflow-x: hidden;
+  width: 100%;
 }
 
-html {
-  scroll-behavior: smooth;
+::selection {
+  background-color: #ff3300; /* International Orange */
+  color: white;
 }
