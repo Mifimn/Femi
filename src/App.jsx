@@ -6,20 +6,20 @@ import { Heart, Volume2, VolumeX, Sparkles } from 'lucide-react';
 // 🔧 CONFIGURATION ZONE
 // ==========================================
 const ASSETS = {
-  image: "/aminah.jpg", 
+  // Make sure you rename your image file to 'islamiyat.jpg' or update this path
+  image: "/islamiyat.jpg", 
   music: "/fola.mp3", 
 };
 
 const LOVE_LETTER = [
-  "Happy Valentine’s Day, Aminah.",
-  "I wanted to take a moment to tell you that you bring more happiness into my life than you could ever imagine. You are my safe harbor; the only person I can truly turn to when the world feels heavy and I’m stressed.",
-  "Honestly, on nights when sleep feels impossible, it is your videos and pictures that bring me peace. I watch them to feel close to you, and it’s that feeling of your presence that finally lets me drift off.",
-  "That is why I ask for them so often—they are my comfort, and I am so incredibly grateful that you always share them with me.",
-  "I love you, and I will always love you, because you are the one person who chases away my loneliness.",
-  "Please forgive me if this message comes later than you expected. You know how I am—I struggle to find the right words, and sometimes I feel like whatever I say won’t be enough to match how I feel inside. It’s just how I was raised.",
-  "I’m also surprised that you still love me after all this time, even when I feel like I haven't done enough for you. I honestly don't know why you choose to be part of my boring life, but I am grateful.",
-  "I want you to know that no matter what, I will always love you. I am aware of everything. I can call it selfishness because you always make me happy for real.",
-  "With all my love,\nMusa"
+  "Happy Valentine's Day, Islamiyat", // This first line gets special big font styling
+  "My everything, Valentine's Day is just a day, but every day with you is a gift. You light up my world, make my heart skip a beat, and fill my life with joy, love, and adventure.",
+  "Your smile is my happy place, your touch sets my soul on fire, and your love is my forever home.",
+  "I'm so grateful to have you by my side, laughing with me, exploring with me, and loving me for who I am. You're the missing piece I didn't know I needed, and now I can't imagine life without you.",
+  "I love the way you make me feel, the way you always know how to make me smile, and the way you always push me to be my best self. You're the best thing that's ever happened to me, and I'm so lucky to have you.",
+  "Happy Valentine's Day, my love! Here's to forever and always, and all the adventures still to come.",
+  "I love you more than words can say, more than any language can express, and more than any heart can contain 💕",
+  "With all my love,\nFemi"
 ];
 
 // ==========================================
@@ -255,7 +255,7 @@ export default function App() {
               transition={{ delay: 0.5 }}
               className="mt-8 text-3xl font-romantic text-glow tracking-widest text-pink-300"
             >
-              For Aminah
+              For Islamiyat
             </motion.p>
             <p className="text-pink-500/50 text-sm mt-2 font-light">Click to Open</p>
           </motion.div>
@@ -286,7 +286,7 @@ export default function App() {
                   <div className="relative w-full h-full rounded-full neon-border overflow-hidden bg-black group">
                     <img 
                       src={ASSETS.image} 
-                      alt="Aminah"
+                      alt="Islamiyat"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       onError={(e) => {
                         e.target.style.display = 'none'; 
